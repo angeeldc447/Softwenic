@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Softwenic - Advanced security testing platform for web applications. Penetration testing, vulnerability scanning, and comprehensive security audits.">
+    <meta name="keywords" content="security testing, penetration testing, vulnerability scanning, web security, code review, Softwenic">
+    <meta name="author" content="Softwenic">
+    <meta property="og:title" content="Softwenic - Web Application Security Testing">
+    <meta property="og:description" content="Protect your web applications with comprehensive security testing and vulnerability assessments.">
+    <meta property="og:url" content="https://softwenic.com">
+    <meta property="og:type" content="website">
+    <title>Softwenic | Web Application Security Testing</title>
+    <link rel="canonical" href="https://softwenic.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-mesh"></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 2L4 10V20C4 30 20 38 20 38C20 38 36 30 36 20V10L20 2Z" stroke="currentColor" stroke-width="2.5" fill="none"/>
+                        <path d="M20 8L10 13V20C10 26 20 32 20 32C20 32 30 26 30 20V13L20 8Z" fill="currentColor" opacity="0.3"/>
+                        <circle cx="20" cy="18" r="4" fill="currentColor"/>
+                    </svg>
+                </div>
+                <span class="logo-text">Softwenic</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link nav-cta">Get Started</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"/>
+                        <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge animate-fade-in">
+                <span class="badge-dot"></span>
+                Trusted by 500+ Companies Worldwide
+            </div>
+            <h1 class="hero-title animate-fade-in-up">
+                <span class="title-accent">Bulletproof</span> Security<br>
+                for Your <span class="title-gradient">Web Apps</span>
+            </h1>
+            <p class="hero-subtitle animate-fade-in-up delay-1">
+                We hunt vulnerabilities before hackers do. Our advanced security testing 
+                platform identifies, analyzes, and helps you fix security flaws in your 
+                web applications.
+            </p>
+            <div class="hero-actions animate-fade-in-up delay-2">
+                <a href="#contact" class="btn btn-primary">
+                    Start Free Scan
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#how-it-works" class="btn btn-secondary">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/>
+                    </svg>
+                    Watch Demo
+                </a>
+            </div>
+            <div class="hero-stats animate-fade-in-up delay-3">
+                <div class="stat-item">
+                    <span class="stat-number">50K+</span>
+                    <span class="stat-label">Vulnerabilities Found</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">99.9%</span>
+                    <span class="stat-label">Accuracy Rate</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Monitoring</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual animate-fade-in delay-2">
+            <div class="security-scanner">
+                <div class="scanner-ring ring-1"></div>
+                <div class="scanner-ring ring-2"></div>
+                <div class="scanner-ring ring-3"></div>
+                <div class="scanner-core">
+                    <svg viewBox="0 0 60 60" fill="none">
+                        <path d="M30 5L8 16V30C8 44 30 55 30 55C30 55 52 44 52 30V16L30 5Z" stroke="currentColor" stroke-width="2"/>
+                        <path d="M22 30L28 36L38 24" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="scanner-particles">
+                    <span></span><span></span><span></span>
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Trusted By Section -->
+    <section class="trusted-by">
+        <div class="container">
+            <p class="trusted-label">Trusted by innovative teams at</p>
+            <div class="trusted-logos">
+                <div class="logo-item">TechCorp</div>
+                <div class="logo-item">SecureBank</div>
+                <div class="logo-item">CloudFirst</div>
+                <div class="logo-item">DataSync</div>
+                <div class="logo-item">CyberEdge</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What We Do</span>
+                <h2 class="section-title">Comprehensive Security<br><span class="text-gradient">Testing Services</span></h2>
+                <p class="section-desc">From automated scans to manual penetration testing, we cover every aspect of web application security.</p>
+            </div>
+            <div class="services-grid">
+                <article class="service-card featured" data-animate>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <rect x="6" y="10" width="36" height="28" rx="3" stroke="currentColor" stroke-width="2"/>
+                            <path d="M6 18h36" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="12" cy="14" r="1.5" fill="currentColor"/>
+                            <circle cx="17" cy="14" r="1.5" fill="currentColor"/>
+                            <circle cx="22" cy="14" r="1.5" fill="currentColor"/>
+                            <path d="M16 28l4 4 8-8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Vulnerability Scanning</h3>
+                    <p class="service-desc">Automated deep scanning of your web applications to identify OWASP Top 10 vulnerabilities, misconfigurations, and security weaknesses.</p>
+                    <ul class="service-features">
+                        <li>SQL Injection Detection</li>
+                        <li>XSS Vulnerability Analysis</li>
+                        <li>Authentication Flaws</li>
+                        <li>API Security Testing</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </article>
+                <article class="service-card" data-animate>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M24 4L6 14v12c0 11 18 18 18 18s18-7 18-18V14L24 4z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M24 14l-8 5v6c0 5.5 8 9 8 9s8-3.5 8-9v-6l-8-5z" stroke="currentColor" stroke-width="2" opacity="0.6"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Penetration Testing</h3>
+                    <p class="service-desc">Expert-led manual testing simulating real-world attacks to uncover complex vulnerabilities that automated tools miss.</p>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </article>
+                <article class="service-card" data-animate>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M12 8h24a4 4 0 014 4v24a4 4 0 01-4 4H12a4 4 0 01-4-4V12a4 4 0 014-4z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M16 18h6M16 24h16M16 30h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Code Review</h3>
+                    <p class="service-desc">In-depth analysis of your source code to identify security anti-patterns, logic flaws, and potential backdoors.</p>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </article>
+                <article class="service-card" data-animate>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2"/>
+                            <path d="M24 14v10l6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">24/7 Monitoring</h3>
+                    <p class="service-desc">Continuous security monitoring with real-time alerts for new vulnerabilities and suspicious activities.</p>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </article>
+                <article class="service-card" data-animate>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 48 48" fill="none">
+                            <path d="M8 24h32M24 8v32" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="2"/>
+                            <path d="M24 4v4M24 40v4M4 24h4M40 24h4" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Compliance Audits</h3>
+                    <p class="service-desc">Ensure your applications meet industry standards like PCI-DSS, HIPAA, SOC 2, and GDPR compliance requirements.</p>
+                    <a href="#contact" class="service-link">Learn More →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header align-left">
+                <span class="section-tag">The Process</span>
+                <h2 class="section-title">How <span class="text-gradient">Softwenic</span> Works</h2>
+            </div>
+            <div class="process-grid">
+                <div class="process-visual">
+                    <div class="process-illustration">
+                        <div class="orbit-system">
+                            <div class="orbit orbit-1">
+                                <div class="orbit-dot"></div>
+                            </div>
+                            <div class="orbit orbit-2">
+                                <div class="orbit-dot"></div>
+                            </div>
+                            <div class="orbit orbit-3">
+                                <div class="orbit-dot"></div>
+                            </div>
+                            <div class="center-node">
+                                <svg viewBox="0 0 40 40" fill="none">
+                                    <path d="M20 4L6 11v10c0 9 14 15 14 15s14-6 14-15V11L20 4z" fill="currentColor" opacity="0.2"/>
+                                    <path d="M20 4L6 11v10c0 9 14 15 14 15s14-6 14-15V11L20 4z" stroke="currentColor" stroke-width="1.5"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="process-steps">
+                    <div class="step" data-animate>
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <h3>Connect Your App</h3>
+                            <p>Simply provide your application URL or integrate with our API. No code changes required to get started.</p>
+                        </div>
+                    </div>
+                    <div class="step" data-animate>
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <h3>Deep Analysis</h3>
+                            <p>Our AI-powered scanner crawls your application, testing every endpoint and parameter for vulnerabilities.</p>
+                        </div>
+                    </div>
+                    <div class="step" data-animate>
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <h3>Detailed Reports</h3>
+                            <p>Receive comprehensive reports with severity ratings, affected components, and step-by-step remediation guides.</p>
+                        </div>
+                    </div>
+                    <div class="step" data-animate>
+                        <div class="step-number">04</div>
+                        <div class="step-content">
+                            <h3>Fix & Verify</h3>
+                            <p>Apply recommended fixes and re-scan instantly to verify vulnerabilities have been properly addressed.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Client Reviews</span>
+                <h2 class="section-title">What Our <span class="text-gradient">Clients Say</span></h2>
+            </div>
+            <div class="testimonials-grid">
+                <blockquote class="testimonial-card" data-animate>
+                    <div class="testimonial-rating">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="testimonial-text">"Softwenic found critical vulnerabilities in our payment system that three other tools completely missed. Their detailed reports made fixing issues straightforward."</p>
+                    <footer class="testimonial-author">
+                        <div class="author-avatar">SK</div>
+                        <div class="author-info">
+                            <cite class="author-name">Sarah Kim</cite>
+                            <span class="author-role">CTO at SecureBank</span>
+                        </div>
+                    </footer>
+                </blockquote>
+                <blockquote class="testimonial-card" data-animate>
+                    <div class="testimonial-rating">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="testimonial-text">"The continuous monitoring feature has been a game-changer. We now catch vulnerabilities within hours of deployment, not weeks."</p>
+                    <footer class="testimonial-author">
+                        <div class="author-avatar">MR</div>
+                        <div class="author-info">
+                            <cite class="author-name">Marcus Rodriguez</cite>
+                            <span class="author-role">Security Lead at CloudFirst</span>
+                        </div>
+                    </footer>
+                </blockquote>
+                <blockquote class="testimonial-card" data-animate>
+                    <div class="testimonial-rating">
+                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                    </div>
+                    <p class="testimonial-text">"We achieved SOC 2 compliance in record time thanks to Softwenic's comprehensive audit reports. Their team's expertise is unmatched."</p>
+                    <footer class="testimonial-author">
+                        <div class="author-avatar">JL</div>
+                        <div class="author-info">
+                            <cite class="author-name">Jennifer Lee</cite>
+                            <span class="author-role">VP Engineering at DataSync</span>
+                        </div>
+                    </footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Pricing Plans</span>
+                <h2 class="section-title">Simple, Transparent <span class="text-gradient">Pricing</span></h2>
+                <p class="section-desc">Choose the plan that fits your security needs. All plans include our core scanning engine.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card" data-animate>
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Starter</h3>
+                        <p class="plan-desc">For small projects and startups</p>
+                        <div class="plan-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount">49</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><svg viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>Up to 5 web applications</li>
+                        <li><svg viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>Weekly automated scans</li>
+                        <li><svg viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>Basic vulnerability reports</li>
+                        <li><svg viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>Email support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Get Started</a>
+                </div>
+                <div class="pricing-card popular" data-animate>
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Professional</h3>
+                        <p class="plan-desc">For growing businesses</p>
+                        <div class="plan-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount">149</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><svg viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>Up to 25 web applications</li>
+                        <li><svg viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>Daily automated scans</li>
+                        <li><svg viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>Advanced reports + remediation</li>
+                        <li><svg viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>API access</li>
+                        <li><svg viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>Priority support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Get Started</a>
+                </div>
+                <div class="pricing-card" data-animate>
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Enterprise</h3>
+                        <p class="plan-desc">For large organizations</p>
+                        <div class="plan-price">
+                            <span class="price-amount">Custom</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><svg viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>Unlimited applications</li>
+                        <li><svg viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>Real-time monitoring</li>
+                        <li><svg viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>Manual penetration testing</li>
+                        <li><svg viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>Compliance reports</li>
+                        <li><svg viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>Dedicated security engineer</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="contact">
+        <div class="container">
+            <div class="cta-content" data-animate>
+                <h2 class="cta-title">Ready to Secure Your<br><span class="text-gradient">Web Applications?</span></h2>
+                <p class="cta-desc">Start with a free vulnerability scan. No credit card required.</p>
+                <form class="cta-form" id="ctaForm">
+                    <div class="form-group">
+                        <input type="url" id="appUrl" placeholder="Enter your website URL" required>
+                        <button type="submit" class="btn btn-primary">
+                            Start Free Scan
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+                <p class="cta-note">🔒 Your data is encrypted and never shared with third parties.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 40 40" fill="none">
+                                <path d="M20 2L4 10V20C4 30 20 38 20 38C20 38 36 30 36 20V10L20 2Z" stroke="currentColor" stroke-width="2.5" fill="none"/>
+                                <circle cx="20" cy="18" r="4" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <span class="logo-text">Softwenic</span>
+                    </a>
+                    <p class="footer-tagline">Securing the web, one application at a time.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z"/></svg>
+                        </a>
+                        <a href="#" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#services">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#">API Docs</a></li>
+                        <li><a href="#">Integrations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Security Blog</a></li>
+                        <li><a href="#">OWASP Guide</a></li>
+                        <li><a href="#">Case Studies</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Softwenic. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
